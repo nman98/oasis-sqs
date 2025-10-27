@@ -3,8 +3,8 @@ package domain
 import (
 	"context"
 
-	v1beta1 "github.com/osmosis-labs/sqs/pkg/api/v1beta1"
-	api "github.com/osmosis-labs/sqs/pkg/api/v1beta1/pools"
+	v1beta1 "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1"
+	api "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1/pools"
 
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	"github.com/osmosis-labs/osmosis/osmomath"

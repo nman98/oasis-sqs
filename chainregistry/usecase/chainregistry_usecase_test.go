@@ -7,11 +7,11 @@ import (
 	"testing"
 	"time"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	api "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1/chainregistry"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	"github.com/osmosis-labs/sqs/log"
-	api "github.com/osmosis-labs/sqs/pkg/api/v1beta1/chainregistry"
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"

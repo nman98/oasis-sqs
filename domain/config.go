@@ -6,9 +6,9 @@ import (
 	"reflect"
 	"strings"
 
+	orderbookplugindomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook/plugin"
+	passthroughdomain "github.com/Oasis-Dex/oasis-sqs/domain/passthrough"
 	"github.com/mitchellh/mapstructure"
-	orderbookplugindomain "github.com/osmosis-labs/sqs/domain/orderbook/plugin"
-	passthroughdomain "github.com/osmosis-labs/sqs/domain/passthrough"
 	"github.com/spf13/viper"
 )
 

@@ -4,7 +4,7 @@ package sqs.pools.v1beta1;
 import "sqs/query/v1beta1/pagination.proto";
 import "sqs/query/v1beta1/sort.proto";
 
-option go_package = "github.com/osmosis-labs/sqs/pkg/api/v1beta1/pools";
+option go_package = "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1/pools";
 
 // IncentiveType represents the type of incentive for the pool.
 enum IncentiveType {

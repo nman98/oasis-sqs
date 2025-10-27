@@ -5,9 +5,9 @@ import (
 	"encoding/json"
 	"fmt"
 
-	sqstx "github.com/osmosis-labs/sqs/domain/cosmos/tx"
-	"github.com/osmosis-labs/sqs/domain/keyring"
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
+	sqstx "github.com/Oasis-Dex/oasis-sqs/domain/cosmos/tx"
+	"github.com/Oasis-Dex/oasis-sqs/domain/keyring"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
 
 	wasmtypes "github.com/CosmWasm/wasmd/x/wasm/types"
 	sdk "github.com/cosmos/cosmos-sdk/types"

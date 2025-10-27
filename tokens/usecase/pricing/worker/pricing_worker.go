@@ -4,9 +4,9 @@ import (
 	"context"
 	"time"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	"github.com/osmosis-labs/sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	"github.com/Oasis-Dex/oasis-sqs/log"
 	"go.uber.org/zap"
 )
 

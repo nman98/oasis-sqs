@@ -3,9 +3,9 @@ package types
 import (
 	"fmt"
 
+	"github.com/Oasis-Dex/oasis-sqs/delivery/http"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/delivery/http"
-	"github.com/osmosis-labs/sqs/domain"
 
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	"github.com/labstack/echo/v4"

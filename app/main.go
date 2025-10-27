@@ -9,8 +9,8 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/osmosis-labs/sqs/domain"
-	sqslog "github.com/osmosis-labs/sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	sqslog "github.com/Oasis-Dex/oasis-sqs/log"
 	"github.com/spf13/viper"
 	_ "github.com/swaggo/echo-swagger"
 	"go.opentelemetry.io/otel"

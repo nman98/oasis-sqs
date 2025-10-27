@@ -3,7 +3,7 @@ package mocks
 import (
 	"time"
 
-	"github.com/osmosis-labs/sqs/sqsutil/datafetchers"
+	"github.com/Oasis-Dex/oasis-sqs/sqsutil/datafetchers"
 )
 
 type MapFetcherMock[K comparable, V any] struct {

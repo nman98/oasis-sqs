@@ -3,10 +3,10 @@ package mvc
 import (
 	"context"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
 )
 
 type OrderBookUsecase interface {

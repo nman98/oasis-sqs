@@ -4,15 +4,15 @@ import (
 	"context"
 	"testing"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/cosmos/tx"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	routerrepo "github.com/Oasis-Dex/oasis-sqs/router/repository"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	txtypes "github.com/cosmos/cosmos-sdk/types/tx"
 	authtypes "github.com/cosmos/cosmos-sdk/x/auth/types"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/cosmos/tx"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	"github.com/osmosis-labs/sqs/log"
-	routerrepo "github.com/osmosis-labs/sqs/router/repository"
 	"github.com/stretchr/testify/assert"
 )
 

@@ -7,10 +7,10 @@ import (
 
 	sdk "github.com/cosmos/cosmos-sdk/types"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/cache"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/cache"
-	"github.com/osmosis-labs/sqs/domain/mvc"
 )
 
 type chainPricing struct {

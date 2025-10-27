@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
 )
 
 type PricingUpdateListenerMock struct {

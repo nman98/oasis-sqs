@@ -4,11 +4,11 @@ import (
 	"context"
 	"testing"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
+	"github.com/Oasis-Dex/oasis-sqs/ingest/usecase/plugins/orderbook/claimbot"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
-	"github.com/osmosis-labs/sqs/ingest/usecase/plugins/orderbook/claimbot"
 
 	"github.com/stretchr/testify/assert"
 )

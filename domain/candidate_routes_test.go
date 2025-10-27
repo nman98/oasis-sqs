@@ -3,10 +3,10 @@ package domain_test
 import (
 	"testing"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
 	"github.com/osmosis-labs/osmosis/v28/ingest/types/cosmwasmpool"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
 	"github.com/stretchr/testify/require"
 )
 

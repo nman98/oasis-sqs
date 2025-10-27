@@ -3,9 +3,9 @@ package http
 import (
 	"net/http"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	"github.com/osmosis-labs/sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	"github.com/Oasis-Dex/oasis-sqs/log"
 
 	"github.com/labstack/echo/v4"
 )

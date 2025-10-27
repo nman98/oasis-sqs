@@ -1,7 +1,7 @@
 syntax = "proto3";
 package sqs.query.v1beta1;
 
-option go_package = "github.com/osmosis-labs/sqs/pkg/api/v1beta1";
+option go_package = "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1";
 
 // PaginationStrategy is an enum that defines the pagination strategy to be used
 // in the PaginationRequest request.

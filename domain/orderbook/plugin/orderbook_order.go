@@ -1,7 +1,7 @@
 package orderbookplugindomain
 
 import (
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
 )
 
 // OrdersResponse represents the response from the orderbook contract containing the orders for a given tick.

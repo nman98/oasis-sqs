@@ -3,11 +3,11 @@ package usecase
 import (
 	"context"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
+	"github.com/Oasis-Dex/oasis-sqs/log"
 	sdk "github.com/cosmos/cosmos-sdk/types"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
-	"github.com/osmosis-labs/sqs/log"
 	"go.uber.org/zap"
 )
 

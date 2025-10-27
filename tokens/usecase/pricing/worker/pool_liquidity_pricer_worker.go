@@ -10,10 +10,10 @@ import (
 
 	"github.com/osmosis-labs/osmosis/osmomath"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	stdosmomath "github.com/osmosis-labs/sqs/domain/osmomath"
-	"github.com/osmosis-labs/sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	stdosmomath "github.com/Oasis-Dex/oasis-sqs/domain/osmomath"
+	"github.com/Oasis-Dex/oasis-sqs/log"
 	"go.uber.org/zap"
 )
 

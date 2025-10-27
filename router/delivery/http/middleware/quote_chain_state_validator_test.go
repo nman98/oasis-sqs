@@ -6,8 +6,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
 	"github.com/labstack/echo/v4"
-	"github.com/osmosis-labs/sqs/domain/mocks"
 	"github.com/stretchr/testify/assert"
 )
 

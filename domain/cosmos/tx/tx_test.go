@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	sqstx "github.com/osmosis-labs/sqs/domain/cosmos/tx"
-	"github.com/osmosis-labs/sqs/domain/mocks"
+	sqstx "github.com/Oasis-Dex/oasis-sqs/domain/cosmos/tx"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
 
 	"github.com/osmosis-labs/osmosis/osmomath"
 	"github.com/osmosis-labs/osmosis/v28/app"

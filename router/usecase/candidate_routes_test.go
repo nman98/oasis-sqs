@@ -5,12 +5,12 @@ import (
 	"slices"
 	"testing"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/routertesting"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
-	"github.com/osmosis-labs/sqs/log"
-	"github.com/osmosis-labs/sqs/router/usecase/routertesting"
 )
 
 var (

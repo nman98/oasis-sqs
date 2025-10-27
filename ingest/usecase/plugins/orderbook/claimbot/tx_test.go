@@ -4,6 +4,10 @@ import (
 	"context"
 	"testing"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain/keyring"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
+	"github.com/Oasis-Dex/oasis-sqs/ingest/usecase/plugins/orderbook/claimbot"
 	cosmosclient "github.com/cosmos/cosmos-sdk/client"
 	"github.com/cosmos/cosmos-sdk/types"
 	sdk "github.com/cosmos/cosmos-sdk/types"
@@ -12,10 +16,6 @@ import (
 	authtypes "github.com/cosmos/cosmos-sdk/x/auth/types"
 	"github.com/osmosis-labs/osmosis/v28/app"
 	"github.com/osmosis-labs/osmosis/v28/app/params"
-	"github.com/osmosis-labs/sqs/domain/keyring"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
-	"github.com/osmosis-labs/sqs/ingest/usecase/plugins/orderbook/claimbot"
 	"github.com/stretchr/testify/assert"
 	"google.golang.org/grpc"
 )

@@ -3,12 +3,12 @@ package usecase_test
 import (
 	"context"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/route"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/routertesting"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/router/usecase"
-	"github.com/osmosis-labs/sqs/router/usecase/route"
-	"github.com/osmosis-labs/sqs/router/usecase/routertesting"
 )
 
 // Sanity check test case to validate get split quote function with a given denom and amount.

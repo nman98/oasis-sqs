@@ -1,8 +1,8 @@
 package routertesting
 
 import (
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/cache"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/cache"
 )
 
 // MainnetTestOptions is a struct that holds the test options for the suite from mainnet state.

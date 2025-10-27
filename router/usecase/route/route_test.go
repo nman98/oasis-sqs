@@ -7,12 +7,12 @@ import (
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	"github.com/stretchr/testify/suite"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	"github.com/osmosis-labs/sqs/log"
-	"github.com/osmosis-labs/sqs/router/usecase/pools"
-	"github.com/osmosis-labs/sqs/router/usecase/route"
-	"github.com/osmosis-labs/sqs/router/usecase/routertesting"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/pools"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/route"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/routertesting"
 
 	"github.com/osmosis-labs/osmosis/osmomath"
 	"github.com/osmosis-labs/osmosis/v28/x/gamm/pool-models/balancer"

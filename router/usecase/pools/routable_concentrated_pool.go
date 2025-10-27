@@ -6,11 +6,11 @@ import (
 
 	"cosmossdk.io/math"
 	storetypes "cosmossdk.io/store/types"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	lru "github.com/hashicorp/golang-lru/v2"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
 
-	"github.com/osmosis-labs/sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
 
 	"github.com/osmosis-labs/osmosis/osmomath"
 	clmath "github.com/osmosis-labs/osmosis/v28/x/concentrated-liquidity/math"

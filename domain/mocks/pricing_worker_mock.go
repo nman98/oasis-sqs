@@ -3,7 +3,7 @@ package mocks
 import (
 	"context"
 
-	"github.com/osmosis-labs/sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
 )
 
 var _ domain.PricingWorker = &PricingWorkerMock{}

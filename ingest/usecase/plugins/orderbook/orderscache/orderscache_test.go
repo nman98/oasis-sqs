@@ -5,11 +5,11 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	orderbookorderscache "github.com/osmosis-labs/sqs/ingest/usecase/plugins/orderbook/orderscache"
-	"github.com/osmosis-labs/sqs/log"
-	"github.com/osmosis-labs/sqs/router/usecase/routertesting"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	orderbookorderscache "github.com/Oasis-Dex/oasis-sqs/ingest/usecase/plugins/orderbook/orderscache"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/routertesting"
 
 	"github.com/stretchr/testify/suite"
 )

@@ -3,9 +3,9 @@ package pools
 import (
 	"context"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
 )
 
 // spotPriceQuoteCalculator implements domain.SpotPriceQuoteCalculator to compute spot price using the quote method.

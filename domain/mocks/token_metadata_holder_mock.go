@@ -1,6 +1,6 @@
 package mocks
 
-import "github.com/osmosis-labs/sqs/domain/mvc"
+import "github.com/Oasis-Dex/oasis-sqs/domain/mvc"
 
 type TokenMetadataHolderMock struct {
 	MockMinPoolLiquidityCap               uint64

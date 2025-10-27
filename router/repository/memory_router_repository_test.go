@@ -3,11 +3,11 @@ package routerrepo_test
 import (
 	"testing"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	routerrepo "github.com/Oasis-Dex/oasis-sqs/router/repository"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
-	"github.com/osmosis-labs/sqs/log"
-	routerrepo "github.com/osmosis-labs/sqs/router/repository"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/suite"
 )

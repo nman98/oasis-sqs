@@ -5,11 +5,11 @@ import (
 	"fmt"
 	"testing"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/routertesting"
+	"github.com/Oasis-Dex/oasis-sqs/tokens/usecase/pricing"
 	"github.com/osmosis-labs/osmosis/osmomath"
 	"github.com/osmosis-labs/osmosis/osmoutils/osmoassert"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/router/usecase/routertesting"
-	"github.com/osmosis-labs/sqs/tokens/usecase/pricing"
 	"github.com/stretchr/testify/suite"
 )
 
@@ -18,6 +18,7 @@ func TestPricingTestSuite(t *testing.T) {
 }
 
 type PricingTestSuite struct {
+	suite.Suite
 	routertesting.RouterTestHelper
 }
 

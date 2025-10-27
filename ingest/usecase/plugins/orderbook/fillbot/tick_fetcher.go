@@ -3,9 +3,9 @@ package fillbot
 import (
 	"context"
 
-	"github.com/osmosis-labs/sqs/domain"
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
-	orderbookplugindomain "github.com/osmosis-labs/sqs/domain/orderbook/plugin"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
+	orderbookplugindomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook/plugin"
 )
 
 func (o *orderbookFillerIngestPlugin) fetchTicksForOrderbook(ctx context.Context, orderbook domain.CanonicalOrderBooksResult) error {

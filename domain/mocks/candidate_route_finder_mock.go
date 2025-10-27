@@ -3,9 +3,9 @@ package mocks
 import (
 	"context"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
 	"github.com/cosmos/cosmos-sdk/types"
-	"github.com/osmosis-labs/sqs/domain"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
 )
 
 type CandidateRouteFinderMock struct {

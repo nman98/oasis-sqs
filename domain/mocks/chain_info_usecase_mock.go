@@ -3,8 +3,8 @@ package mocks
 import (
 	"context"
 
-	chaininfoclient "github.com/osmosis-labs/sqs/chaininfo/client"
-	"github.com/osmosis-labs/sqs/domain/mvc"
+	chaininfoclient "github.com/Oasis-Dex/oasis-sqs/chaininfo/client"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
 
 	ctypes "github.com/cometbft/cometbft/rpc/core/types"
 )

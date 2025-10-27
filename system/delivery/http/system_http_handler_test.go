@@ -7,11 +7,11 @@ import (
 	"net/http/httptest"
 	"testing"
 
+	chaininfoclient "github.com/Oasis-Dex/oasis-sqs/chaininfo/client"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	deliveryhttp "github.com/Oasis-Dex/oasis-sqs/system/delivery/http"
 	"github.com/labstack/echo/v4"
-	chaininfoclient "github.com/osmosis-labs/sqs/chaininfo/client"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	"github.com/osmosis-labs/sqs/log"
-	deliveryhttp "github.com/osmosis-labs/sqs/system/delivery/http"
 
 	ctypes "github.com/cometbft/cometbft/rpc/core/types"
 
@@ -179,25 +179,25 @@ func TestExtractVersion(t *testing.T) {
 	}{
 		{
 			name:         "version is specified first in the ldFlagsValue",
-			ldFlagsValue: "-X github.com/osmosis-labs/sqs/version=0.1.2-4-g79c82c8     -w -s -linkmode=external -extldflags '-Wl,-z,muldefs -static'",
+			ldFlagsValue: "-X github.com/Oasis-Dex/oasis-sqs/version=0.1.2-4-g79c82c8     -w -s -linkmode=external -extldflags '-Wl,-z,muldefs -static'",
 
 			expectedVersion: "0.1.2-4-g79c82c8",
 		},
 		{
 			name:         "version is specified in the end of ldFlagsValue",
-			ldFlagsValue: "-w -s -linkmode=external -extldflags '-Wl,-z,muldefs -static' -X github.com/osmosis-labs/sqs/version=0.1.2-4-g79c82c8",
+			ldFlagsValue: "-w -s -linkmode=external -extldflags '-Wl,-z,muldefs -static' -X github.com/Oasis-Dex/oasis-sqs/version=0.1.2-4-g79c82c8",
 
 			expectedVersion: "0.1.2-4-g79c82c8",
 		},
 		{
 			name:         "version is specified in the middle of ldFlagsValue",
-			ldFlagsValue: "-extldflags '-Wl,-z,muldefs -static' -X github.com/osmosis-labs/sqs/version=0.1.2-4-g79c82c8 -w -s -linkmode=external",
+			ldFlagsValue: "-extldflags '-Wl,-z,muldefs -static' -X github.com/Oasis-Dex/oasis-sqs/version=0.1.2-4-g79c82c8 -w -s -linkmode=external",
 
 			expectedVersion: "0.1.2-4-g79c82c8",
 		},
 		{
 			name:         "ldFlagsValue only version",
-			ldFlagsValue: "-X github.com/osmosis-labs/sqs/version=0.1.2-4-g79c82c8",
+			ldFlagsValue: "-X github.com/Oasis-Dex/oasis-sqs/version=0.1.2-4-g79c82c8",
 
 			expectedVersion: "0.1.2-4-g79c82c8",
 		},

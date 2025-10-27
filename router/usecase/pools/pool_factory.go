@@ -1,11 +1,11 @@
 package pools
 
 import (
-	cosmwasmdomain "github.com/osmosis-labs/sqs/domain/cosmwasm"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
+	cosmwasmdomain "github.com/Oasis-Dex/oasis-sqs/domain/cosmwasm"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/router/usecase/pools/balancer"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/pools/balancer"
 
 	"github.com/osmosis-labs/osmosis/osmomath"
 	concentratedmodel "github.com/osmosis-labs/osmosis/v28/x/concentrated-liquidity/model"

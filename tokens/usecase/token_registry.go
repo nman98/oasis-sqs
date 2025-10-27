@@ -7,7 +7,7 @@ import (
 	"io"
 	"net/http"
 
-	"github.com/osmosis-labs/sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
 )
 
 // GetTokensFromChainRegistryFunc is a GetTokensFromChainRegistry function signature.

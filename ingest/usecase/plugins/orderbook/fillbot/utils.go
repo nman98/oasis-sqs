@@ -3,10 +3,10 @@ package fillbot
 import (
 	"fmt"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	orderbookplugindomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook/plugin"
+	blockctx "github.com/Oasis-Dex/oasis-sqs/ingest/usecase/plugins/orderbook/fillbot/context/block"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	orderbookplugindomain "github.com/osmosis-labs/sqs/domain/orderbook/plugin"
-	blockctx "github.com/osmosis-labs/sqs/ingest/usecase/plugins/orderbook/fillbot/context/block"
 	"go.uber.org/zap"
 )
 

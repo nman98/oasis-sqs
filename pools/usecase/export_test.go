@@ -1,9 +1,9 @@
 package usecase
 
 import (
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
 
 	"github.com/osmosis-labs/osmosis/v28/x/gamm/types"
 

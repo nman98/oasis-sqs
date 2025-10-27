@@ -13,9 +13,9 @@ import (
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 	echoSwagger "github.com/swaggo/echo-swagger"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	"github.com/osmosis-labs/sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	"github.com/Oasis-Dex/oasis-sqs/log"
 
 	"github.com/labstack/echo/v4"
 )
@@ -106,14 +106,14 @@ func (h *SystemHandler) GetVersion(c echo.Context) error {
 
 // extractVersion extracts the version string from the ldflags
 func extractVersion(ldGlagsValueStr string) (string, error) {
-	// Find the position of github.com/osmosis-labs/sqs/version=
+	// Find the position of github.com/Oasis-Dex/oasis-sqs/version=
 	index := strings.Index(ldGlagsValueStr, versionPlaceholder)
 
 	if index == -1 {
 		return "", fmt.Errorf("No version string found")
 	}
 
-	// Extract the substring after github.com/osmosis-labs/sqs/version=
+	// Extract the substring after github.com/Oasis-Dex/oasis-sqs/version=
 	substring := ldGlagsValueStr[index+len(versionPlaceholder):]
 
 	index = strings.Index(substring, whiteSpacePlaceholder)

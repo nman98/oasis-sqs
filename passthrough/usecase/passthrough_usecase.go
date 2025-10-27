@@ -9,11 +9,11 @@ import (
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	"go.uber.org/zap"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	passthroughdomain "github.com/Oasis-Dex/oasis-sqs/domain/passthrough"
+	"github.com/Oasis-Dex/oasis-sqs/log"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	passthroughdomain "github.com/osmosis-labs/sqs/domain/passthrough"
-	"github.com/osmosis-labs/sqs/log"
 )
 
 type passthroughUseCase struct {

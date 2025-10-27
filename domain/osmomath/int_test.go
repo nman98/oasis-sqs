@@ -4,8 +4,8 @@ import (
 	"math/big"
 	"testing"
 
+	sqsosmomath "github.com/Oasis-Dex/oasis-sqs/domain/osmomath"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	sqsosmomath "github.com/osmosis-labs/sqs/domain/osmomath"
 	"github.com/stretchr/testify/assert"
 )
 

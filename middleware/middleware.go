@@ -11,9 +11,9 @@ import (
 	"go.uber.org/zap"
 	gotrace "golang.org/x/exp/trace"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/log"
 	"github.com/labstack/echo/v4"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/log"
 	"go.opentelemetry.io/otel/attribute"
 	"go.opentelemetry.io/otel/trace"
 )

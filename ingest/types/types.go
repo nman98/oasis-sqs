@@ -5,9 +5,9 @@ import (
 	"sort"
 	"strings"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain/sync/atomic"
+	api "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1/pools"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain/sync/atomic"
-	api "github.com/osmosis-labs/sqs/pkg/api/v1beta1/pools"
 
 	ingesttypes "github.com/osmosis-labs/osmosis/v28/ingest/types"
 	"github.com/osmosis-labs/osmosis/v28/ingest/types/passthroughdomain"
@@ -28,6 +28,9 @@ var DefaultTakerFee = ingesttypes.DefaultTakerFee
 
 type PoolI interface {
 	ingesttypes.PoolI
+
+	// GetId returns the pool ID
+	GetId() uint64
 
 	// GetAPRData gets the APR data for the pool
 	GetAPRData() passthroughdomain.PoolAPRDataStatusWrap

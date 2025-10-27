@@ -5,11 +5,12 @@ package pools
 
 import (
 	fmt "fmt"
-	proto "github.com/cosmos/gogoproto/proto"
-	v1beta1 "github.com/osmosis-labs/sqs/pkg/api/v1beta1"
 	io "io"
 	math "math"
 	math_bits "math/bits"
+
+	v1beta1 "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1"
+	proto "github.com/cosmos/gogoproto/proto"
 )
 
 // Reference imports to suppress errors if they are not otherwise used.

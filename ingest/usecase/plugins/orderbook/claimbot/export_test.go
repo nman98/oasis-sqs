@@ -3,11 +3,11 @@ package claimbot
 import (
 	"context"
 
-	"github.com/osmosis-labs/sqs/domain"
-	sqstx "github.com/osmosis-labs/sqs/domain/cosmos/tx"
-	"github.com/osmosis-labs/sqs/domain/keyring"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	sqstx "github.com/Oasis-Dex/oasis-sqs/domain/cosmos/tx"
+	"github.com/Oasis-Dex/oasis-sqs/domain/keyring"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
 
 	"github.com/osmosis-labs/osmosis/v28/app/params"
 	txfeestypes "github.com/osmosis-labs/osmosis/v28/x/txfees/types"

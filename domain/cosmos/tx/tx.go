@@ -4,8 +4,8 @@ package tx
 import (
 	"context"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
 
 	txfeestypes "github.com/osmosis-labs/osmosis/v28/x/txfees/types"
 

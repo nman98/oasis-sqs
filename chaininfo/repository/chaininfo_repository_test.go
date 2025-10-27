@@ -3,7 +3,7 @@ package chaininforepo_test
 import (
 	"testing"
 
-	chaininforepo "github.com/osmosis-labs/sqs/chaininfo/repository"
+	chaininforepo "github.com/Oasis-Dex/oasis-sqs/chaininfo/repository"
 	"github.com/stretchr/testify/require"
 )
 

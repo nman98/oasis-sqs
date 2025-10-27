@@ -1,8 +1,8 @@
 package main
 
 import (
-	"github.com/osmosis-labs/sqs/domain"
-	passthroughdomain "github.com/osmosis-labs/sqs/domain/passthrough"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	passthroughdomain "github.com/Oasis-Dex/oasis-sqs/domain/passthrough"
 )
 
 // DefaultConfig defines the default config for the sidecar query server.

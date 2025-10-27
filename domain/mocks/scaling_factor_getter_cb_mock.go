@@ -3,8 +3,8 @@ package mocks
 import (
 	"fmt"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
 )
 
 // setupMockScalingFactorCb configures a mock scaling factor callback to return the given

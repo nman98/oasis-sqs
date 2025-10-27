@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"os"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
 	"github.com/osmosis-labs/osmosis/v28/ingest/types/json"
-	"github.com/osmosis-labs/sqs/domain"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
 
 	concentratedmodel "github.com/osmosis-labs/osmosis/v28/x/concentrated-liquidity/model"
 	cosmwasmpoolmodel "github.com/osmosis-labs/osmosis/v28/x/cosmwasmpool/model"

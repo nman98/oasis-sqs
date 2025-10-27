@@ -1,12 +1,12 @@
 package routertesting
 
 import (
-	"github.com/osmosis-labs/sqs/domain"
-	cosmwasmdomain "github.com/osmosis-labs/sqs/domain/cosmwasm"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
-	"github.com/osmosis-labs/sqs/router/usecase"
-	"github.com/osmosis-labs/sqs/router/usecase/pools"
-	"github.com/osmosis-labs/sqs/router/usecase/route"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	cosmwasmdomain "github.com/Oasis-Dex/oasis-sqs/domain/cosmwasm"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/pools"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/route"
 
 	"github.com/osmosis-labs/osmosis/osmomath"
 

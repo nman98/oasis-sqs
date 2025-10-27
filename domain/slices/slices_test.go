@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/osmosis-labs/sqs/domain/slices"
+	"github.com/Oasis-Dex/oasis-sqs/domain/slices"
 )
 
 func TestSplit(t *testing.T) {

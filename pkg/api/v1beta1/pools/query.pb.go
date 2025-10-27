@@ -6,19 +6,20 @@ package pools
 import (
 	context "context"
 	fmt "fmt"
+	math "math"
+
+	_ "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1"
 	_ "github.com/cosmos/cosmos-sdk/types"
 	_ "github.com/cosmos/cosmos-sdk/types/msgservice"
 	_ "github.com/cosmos/cosmos-sdk/types/tx/amino"
 	_ "github.com/cosmos/gogoproto/gogoproto"
 	grpc1 "github.com/cosmos/gogoproto/grpc"
 	proto "github.com/cosmos/gogoproto/proto"
-	_ "github.com/osmosis-labs/sqs/pkg/api/v1beta1"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
 	_ "google.golang.org/protobuf/types/known/durationpb"
-	math "math"
 )
 
 // Reference imports to suppress errors if they are not otherwise used.

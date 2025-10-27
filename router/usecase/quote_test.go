@@ -6,15 +6,15 @@ import (
 
 	sdk "github.com/cosmos/cosmos-sdk/types"
 
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
-	"github.com/osmosis-labs/sqs/log"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
+	"github.com/Oasis-Dex/oasis-sqs/log"
 
-	"github.com/osmosis-labs/sqs/domain"
-	cosmwasmdomain "github.com/osmosis-labs/sqs/domain/cosmwasm"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	"github.com/osmosis-labs/sqs/router/usecase"
-	"github.com/osmosis-labs/sqs/router/usecase/pools"
-	"github.com/osmosis-labs/sqs/router/usecase/route"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	cosmwasmdomain "github.com/Oasis-Dex/oasis-sqs/domain/cosmwasm"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/pools"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/route"
 
 	"github.com/osmosis-labs/osmosis/osmomath"
 	"github.com/osmosis-labs/osmosis/v28/x/gamm/pool-models/balancer"

@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/osmosis-labs/sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
 )
 
 type PoolLiquidityPricingMock struct {

@@ -6,11 +6,11 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	"github.com/osmosis-labs/sqs/domain/workerpool"
-	"github.com/osmosis-labs/sqs/log"
-	"github.com/osmosis-labs/sqs/router/usecase/routertesting/parsing"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	"github.com/Oasis-Dex/oasis-sqs/domain/workerpool"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/routertesting/parsing"
 
 	"go.uber.org/zap"
 

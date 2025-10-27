@@ -4,9 +4,9 @@ import (
 	"context"
 	"strings"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain/cache"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain/cache"
 )
 
 // PricingSourceType defines the enumeration

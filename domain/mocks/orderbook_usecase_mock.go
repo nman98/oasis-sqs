@@ -3,10 +3,10 @@ package mocks
 import (
 	"context"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
 
 	"github.com/osmosis-labs/osmosis/osmomath"
 )

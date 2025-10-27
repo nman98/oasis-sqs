@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/osmosis-labs/sqs/sqsutil/datafetchers"
+	"github.com/Oasis-Dex/oasis-sqs/sqsutil/datafetchers"
 	"github.com/stretchr/testify/assert"
 )
 

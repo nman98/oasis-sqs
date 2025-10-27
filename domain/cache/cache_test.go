@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/osmosis-labs/sqs/domain/cache"
+	"github.com/Oasis-Dex/oasis-sqs/domain/cache"
 )
 
 // This is a basic ChatGPT generates test case for the cache.

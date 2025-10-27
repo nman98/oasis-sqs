@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"testing"
 
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/router/usecase"
 )
 
 var (
@@ -60,14 +60,14 @@ func (s *RouterTestSuite) TestGetPrecomputeOrderOfMagnitude() {
 
 }
 
-// go test -benchmem -run=^$ -bench ^BenchmarkGetPrecomputeOrderOfMagnitude$ github.com/osmosis-labs/sqs/router/usecase -count=6
+// go test -benchmem -run=^$ -bench ^BenchmarkGetPrecomputeOrderOfMagnitude$ github.com/Oasis-Dex/oasis-sqs/router/usecase -count=6
 func BenchmarkGetPrecomputeOrderOfMagnitude(b *testing.B) {
 	for i := 0; i < b.N; i++ {
 		_ = usecase.GetPrecomputeOrderOfMagnitude(testAmount)
 	}
 }
 
-// go test -benchmem -run=^$ -bench ^BenchmarkOrderOfMagnitude$ github.com/osmosis-labs/sqs/router/usecase -count=6 > old
+// go test -benchmem -run=^$ -bench ^BenchmarkOrderOfMagnitude$ github.com/Oasis-Dex/oasis-sqs/router/usecase -count=6 > old
 func BenchmarkOrderOfMagnitude(b *testing.B) {
 	for i := 0; i < b.N; i++ {
 		_ = osmomath.OrderOfMagnitude(testAmount.ToLegacyDec())

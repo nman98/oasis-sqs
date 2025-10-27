@@ -6,9 +6,9 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/log"
-	"github.com/osmosis-labs/sqs/router/usecase/pools"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/pools"
 
 	"github.com/osmosis-labs/osmosis/osmomath"
 

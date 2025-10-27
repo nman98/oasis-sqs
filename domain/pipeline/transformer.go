@@ -3,7 +3,7 @@ package pipeline
 import (
 	"sort"
 
-	"github.com/osmosis-labs/sqs/domain/sync/atomic"
+	"github.com/Oasis-Dex/oasis-sqs/domain/sync/atomic"
 )
 
 // Transformer defines a generic interface for filtering and sorting data.

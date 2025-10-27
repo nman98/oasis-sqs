@@ -8,13 +8,13 @@ import (
 	"testing"
 
 	"cosmossdk.io/math"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	routerdelivery "github.com/Oasis-Dex/oasis-sqs/router/delivery/http"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/routertesting"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	"github.com/labstack/echo/v4"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	routerdelivery "github.com/osmosis-labs/sqs/router/delivery/http"
-	"github.com/osmosis-labs/sqs/router/usecase/routertesting"
 	"github.com/stretchr/testify/suite"
 )
 

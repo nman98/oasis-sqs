@@ -3,11 +3,11 @@ package pricing
 import (
 	"fmt"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/cache"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	chainpricing "github.com/osmosis-labs/sqs/tokens/usecase/pricing/chain"
-	coingeckopricing "github.com/osmosis-labs/sqs/tokens/usecase/pricing/coingecko"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/cache"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	chainpricing "github.com/Oasis-Dex/oasis-sqs/tokens/usecase/pricing/chain"
+	coingeckopricing "github.com/Oasis-Dex/oasis-sqs/tokens/usecase/pricing/coingecko"
 )
 
 // NewPricingStrategy is a factory method to create the pricing strategy based on the desired source.

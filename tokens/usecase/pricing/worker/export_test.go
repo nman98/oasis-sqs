@@ -1,6 +1,6 @@
 package worker
 
-import "github.com/osmosis-labs/sqs/domain"
+import "github.com/Oasis-Dex/oasis-sqs/domain"
 
 type PoolLiquidityPricerWorker = poolLiquidityPricerWorker
 

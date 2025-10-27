@@ -3,10 +3,10 @@ package http
 import (
 	"net/http"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	"github.com/osmosis-labs/sqs/log"
-	api "github.com/osmosis-labs/sqs/pkg/api/v1beta1/chainregistry"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	api "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1/chainregistry"
 
 	"github.com/labstack/echo/v4"
 )

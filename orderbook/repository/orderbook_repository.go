@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"sync"
 
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
 )
 
 type orderbookRepositoryImpl struct {

@@ -12,10 +12,10 @@ import (
 	signingtypes "github.com/cosmos/cosmos-sdk/types/tx/signing"
 	authtypes "github.com/cosmos/cosmos-sdk/x/auth/types"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/keyring"
+	routerrepo "github.com/Oasis-Dex/oasis-sqs/router/repository"
 	"github.com/osmosis-labs/osmosis/v28/app/params"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/keyring"
-	routerrepo "github.com/osmosis-labs/sqs/router/repository"
 	"google.golang.org/grpc"
 
 	gogogrpc "github.com/cosmos/gogoproto/grpc"

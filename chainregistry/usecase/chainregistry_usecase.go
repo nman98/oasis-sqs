@@ -7,11 +7,11 @@ import (
 	"fmt"
 	"time"
 
-	sqshttp "github.com/osmosis-labs/sqs/delivery/http"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	"github.com/osmosis-labs/sqs/log"
-	api "github.com/osmosis-labs/sqs/pkg/api/v1beta1/chainregistry"
+	sqshttp "github.com/Oasis-Dex/oasis-sqs/delivery/http"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	api "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1/chainregistry"
 	"go.uber.org/zap"
 
 	"github.com/osmosis-labs/osmosis/osmomath"

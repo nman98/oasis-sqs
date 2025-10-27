@@ -3,8 +3,8 @@ package domain_test
 import (
 	"testing"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
 	"github.com/stretchr/testify/require"
 )
 

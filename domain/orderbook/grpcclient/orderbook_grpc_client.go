@@ -4,9 +4,9 @@ import (
 	"context"
 	"fmt"
 
-	cosmwasmdomain "github.com/osmosis-labs/sqs/domain/cosmwasm"
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
-	"github.com/osmosis-labs/sqs/domain/slices"
+	cosmwasmdomain "github.com/Oasis-Dex/oasis-sqs/domain/cosmwasm"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
+	"github.com/Oasis-Dex/oasis-sqs/domain/slices"
 
 	wasmtypes "github.com/CosmWasm/wasmd/x/wasm/types"
 )

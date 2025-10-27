@@ -5,13 +5,13 @@ import (
 	"net/http"
 	"strconv"
 
-	deliveryhttp "github.com/osmosis-labs/sqs/delivery/http"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
-	"github.com/osmosis-labs/sqs/log"
-	"github.com/osmosis-labs/sqs/router/delivery/http/middleware"
-	"github.com/osmosis-labs/sqs/router/types"
+	deliveryhttp "github.com/Oasis-Dex/oasis-sqs/delivery/http"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/router/delivery/http/middleware"
+	"github.com/Oasis-Dex/oasis-sqs/router/types"
 
 	"github.com/osmosis-labs/osmosis/osmomath"
 

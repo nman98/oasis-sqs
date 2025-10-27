@@ -3,7 +3,7 @@ package orderbookplugindomain
 import (
 	"context"
 
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
 )
 
 // OrderbookCWAPIClient is an interface for fetching orders by tick from the orderbook contract.

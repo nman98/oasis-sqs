@@ -3,7 +3,7 @@ package pipeline
 import (
 	"testing"
 
-	v1beta1 "github.com/osmosis-labs/sqs/pkg/api/v1beta1"
+	v1beta1 "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1"
 
 	"github.com/stretchr/testify/require"
 )

@@ -6,14 +6,14 @@ import (
 	"fmt"
 	"testing"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	passthroughdomain "github.com/Oasis-Dex/oasis-sqs/domain/passthrough"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/passthrough/usecase"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/routertesting"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	passthroughdomain "github.com/osmosis-labs/sqs/domain/passthrough"
-	"github.com/osmosis-labs/sqs/log"
-	"github.com/osmosis-labs/sqs/passthrough/usecase"
-	"github.com/osmosis-labs/sqs/router/usecase/routertesting"
 	"github.com/stretchr/testify/suite"
 )
 

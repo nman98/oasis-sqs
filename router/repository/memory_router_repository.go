@@ -7,13 +7,13 @@ import (
 	"sync/atomic"
 
 	"cosmossdk.io/math"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
-	"github.com/osmosis-labs/sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
+	"github.com/Oasis-Dex/oasis-sqs/log"
 
+	sqsosmomath "github.com/Oasis-Dex/oasis-sqs/domain/osmomath"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	sqsosmomath "github.com/osmosis-labs/sqs/domain/osmomath"
 )
 
 // BaseFeeRepository represents the contract for a repository handling base fee information

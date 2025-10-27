@@ -4,9 +4,9 @@ import (
 	"context"
 	"testing"
 
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/router/usecase"
 )
 
 // Microbenchmark for the GetSplitQuote function.

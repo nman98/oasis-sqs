@@ -5,13 +5,13 @@ import (
 	"fmt"
 	"sync/atomic"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/cosmos/tx"
-	"github.com/osmosis-labs/sqs/domain/keyring"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
-	"github.com/osmosis-labs/sqs/domain/slices"
-	"github.com/osmosis-labs/sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/cosmos/tx"
+	"github.com/Oasis-Dex/oasis-sqs/domain/keyring"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
+	"github.com/Oasis-Dex/oasis-sqs/domain/slices"
+	"github.com/Oasis-Dex/oasis-sqs/log"
 
 	"github.com/osmosis-labs/osmosis/osmomath"
 

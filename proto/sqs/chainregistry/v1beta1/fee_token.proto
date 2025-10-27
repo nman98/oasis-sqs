@@ -1,7 +1,7 @@
 syntax = "proto3";
 package sqs.chainregistry.v1beta1;
 
-option go_package = "github.com/osmosis-labs/sqs/pkg/api/v1beta1/chainregistry";
+option go_package = "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1/chainregistry";
 
 message FeeToken {
   // Denom is the denomination of the fee token.

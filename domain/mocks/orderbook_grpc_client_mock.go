@@ -3,8 +3,8 @@ package mocks
 import (
 	"context"
 
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
-	orderbookgrpcclientdomain "github.com/osmosis-labs/sqs/domain/orderbook/grpcclient"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
+	orderbookgrpcclientdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook/grpcclient"
 )
 
 var _ orderbookgrpcclientdomain.OrderBookClient = (*OrderbookGRPCClientMock)(nil)

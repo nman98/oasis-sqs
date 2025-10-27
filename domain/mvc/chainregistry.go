@@ -3,7 +3,7 @@ package mvc
 import (
 	"context"
 
-	api "github.com/osmosis-labs/sqs/pkg/api/v1beta1/chainregistry"
+	api "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1/chainregistry"
 )
 
 // ChainregistryUsecase represents the chainregistry module's use cases

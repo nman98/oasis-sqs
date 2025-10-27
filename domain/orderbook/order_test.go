@@ -3,7 +3,7 @@ package orderbookdomain_test
 import (
 	"testing"
 
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
 
 	"github.com/osmosis-labs/osmosis/osmomath"
 

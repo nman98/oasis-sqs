@@ -3,12 +3,12 @@ package http
 import (
 	"net/http"
 
-	deliveryhttp "github.com/osmosis-labs/sqs/delivery/http"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	_ "github.com/osmosis-labs/sqs/domain/passthrough"
-	"github.com/osmosis-labs/sqs/log"
-	"github.com/osmosis-labs/sqs/orderbook/types"
+	deliveryhttp "github.com/Oasis-Dex/oasis-sqs/delivery/http"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	_ "github.com/Oasis-Dex/oasis-sqs/domain/passthrough"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/orderbook/types"
 
 	"github.com/labstack/echo/v4"
 

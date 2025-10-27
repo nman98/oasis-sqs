@@ -6,9 +6,9 @@ import (
 
 	"cosmossdk.io/math"
 	wasmtypes "github.com/CosmWasm/wasmd/x/wasm/types"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	cosmwasmdomain "github.com/Oasis-Dex/oasis-sqs/domain/cosmwasm"
 	sdk "github.com/cosmos/cosmos-sdk/types"
-	"github.com/osmosis-labs/sqs/domain"
-	cosmwasmdomain "github.com/osmosis-labs/sqs/domain/cosmwasm"
 
 	"github.com/osmosis-labs/osmosis/osmomath"
 	"github.com/osmosis-labs/osmosis/v28/x/cosmwasmpool/cosmwasm/msg"

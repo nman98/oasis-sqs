@@ -1,12 +1,12 @@
 package claimbot
 
 import (
-	"github.com/osmosis-labs/sqs/delivery/grpc"
-	authtypes "github.com/osmosis-labs/sqs/domain/cosmos/auth/types"
-	sqstx "github.com/osmosis-labs/sqs/domain/cosmos/tx"
-	"github.com/osmosis-labs/sqs/domain/keyring"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	"github.com/osmosis-labs/sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/delivery/grpc"
+	authtypes "github.com/Oasis-Dex/oasis-sqs/domain/cosmos/auth/types"
+	sqstx "github.com/Oasis-Dex/oasis-sqs/domain/cosmos/tx"
+	"github.com/Oasis-Dex/oasis-sqs/domain/keyring"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	"github.com/Oasis-Dex/oasis-sqs/log"
 
 	txfeestypes "github.com/osmosis-labs/osmosis/v28/x/txfees/types"
 

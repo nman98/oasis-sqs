@@ -4,7 +4,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/osmosis-labs/sqs/domain/sync/atomic"
+	"github.com/Oasis-Dex/oasis-sqs/domain/sync/atomic"
 
 	"github.com/stretchr/testify/require"
 )

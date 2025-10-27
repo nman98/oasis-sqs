@@ -3,7 +3,7 @@ package grpc_test
 import (
 	"testing"
 
-	"github.com/osmosis-labs/sqs/delivery/grpc"
+	"github.com/Oasis-Dex/oasis-sqs/delivery/grpc"
 
 	"github.com/stretchr/testify/assert"
 )

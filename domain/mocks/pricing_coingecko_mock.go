@@ -3,8 +3,8 @@ package mocks
 import (
 	"context"
 
+	coingeckopricing "github.com/Oasis-Dex/oasis-sqs/tokens/usecase/pricing/coingecko"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	coingeckopricing "github.com/osmosis-labs/sqs/tokens/usecase/pricing/coingecko"
 )
 
 const (

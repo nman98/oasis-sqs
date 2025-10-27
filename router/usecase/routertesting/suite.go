@@ -8,27 +8,27 @@ import (
 
 	sdk "github.com/cosmos/cosmos-sdk/types"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/cache"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
-	ingestusecase "github.com/osmosis-labs/sqs/ingest/usecase"
-	"github.com/osmosis-labs/sqs/log"
-	poolsusecase "github.com/osmosis-labs/sqs/pools/usecase"
-	routerusecase "github.com/osmosis-labs/sqs/router/usecase"
-	"github.com/osmosis-labs/sqs/router/usecase/route"
-	"github.com/osmosis-labs/sqs/router/usecase/routertesting/parsing"
-	tokensusecase "github.com/osmosis-labs/sqs/tokens/usecase"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/cache"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
+	ingestusecase "github.com/Oasis-Dex/oasis-sqs/ingest/usecase"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	poolsusecase "github.com/Oasis-Dex/oasis-sqs/pools/usecase"
+	routerusecase "github.com/Oasis-Dex/oasis-sqs/router/usecase"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/route"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/routertesting/parsing"
+	tokensusecase "github.com/Oasis-Dex/oasis-sqs/tokens/usecase"
 
-	routerrepo "github.com/osmosis-labs/sqs/router/repository"
+	routerrepo "github.com/Oasis-Dex/oasis-sqs/router/repository"
 
+	"github.com/Oasis-Dex/oasis-sqs/tokens/usecase/pricing"
+	coingeckopricing "github.com/Oasis-Dex/oasis-sqs/tokens/usecase/pricing/coingecko"
 	"github.com/osmosis-labs/osmosis/osmomath"
 	"github.com/osmosis-labs/osmosis/v28/app"
 	"github.com/osmosis-labs/osmosis/v28/app/apptesting"
 	poolmanagertypes "github.com/osmosis-labs/osmosis/v28/x/poolmanager/types"
-	"github.com/osmosis-labs/sqs/tokens/usecase/pricing"
-	coingeckopricing "github.com/osmosis-labs/sqs/tokens/usecase/pricing/coingecko"
 )
 
 type RouterTestHelper struct {

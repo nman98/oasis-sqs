@@ -3,6 +3,7 @@ package passthroughdomain
 import (
 	"context"
 
+	polarisgrpc "github.com/Oasis-Dex/oasis-sqs/delivery/grpc"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	query "github.com/cosmos/cosmos-sdk/types/query"
 	banktypes "github.com/cosmos/cosmos-sdk/x/bank/types"
@@ -12,7 +13,6 @@ import (
 	concentratedLiquidity "github.com/osmosis-labs/osmosis/v28/x/concentrated-liquidity/client/queryproto"
 	cosmwasmpool "github.com/osmosis-labs/osmosis/v28/x/cosmwasmpool/client/queryproto"
 	lockup "github.com/osmosis-labs/osmosis/v28/x/lockup/types"
-	polarisgrpc "github.com/osmosis-labs/sqs/delivery/grpc"
 	"google.golang.org/grpc"
 )
 

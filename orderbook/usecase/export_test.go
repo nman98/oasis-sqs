@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/osmosis-labs/sqs/domain"
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
 )
 
 // SetFetchActiveOrdersEveryDuration overrides the fetchActiveOrdersDuration for testing purposes

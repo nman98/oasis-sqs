@@ -3,8 +3,8 @@ package mocks
 import (
 	"context"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
 
 	"github.com/osmosis-labs/osmosis/osmomath"
 )

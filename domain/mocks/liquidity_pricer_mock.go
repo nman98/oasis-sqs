@@ -2,9 +2,9 @@ package mocks
 
 import (
 	"cosmossdk.io/math"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
 	"github.com/cosmos/cosmos-sdk/types"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
 )
 
 type LiquidityPricerMock struct {

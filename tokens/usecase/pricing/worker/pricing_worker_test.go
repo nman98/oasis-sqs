@@ -7,17 +7,18 @@ import (
 	"testing"
 	"time"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/routertesting"
+	"github.com/Oasis-Dex/oasis-sqs/tokens/usecase/pricing/worker"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	"github.com/osmosis-labs/sqs/log"
-	"github.com/osmosis-labs/sqs/router/usecase/routertesting"
-	"github.com/osmosis-labs/sqs/tokens/usecase/pricing/worker"
 	"github.com/spf13/viper"
 	"github.com/stretchr/testify/suite"
 )
 
 type PricingWorkerTestSuite struct {
+	suite.Suite
 	routertesting.RouterTestHelper
 }
 

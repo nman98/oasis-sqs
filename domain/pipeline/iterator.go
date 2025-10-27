@@ -3,7 +3,7 @@ package pipeline
 import (
 	"fmt"
 
-	"github.com/osmosis-labs/sqs/domain/sync/atomic"
+	"github.com/Oasis-Dex/oasis-sqs/domain/sync/atomic"
 )
 
 // Iterator interface defines methods for filtering, sorting, and chunked access

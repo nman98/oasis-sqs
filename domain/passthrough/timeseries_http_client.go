@@ -3,8 +3,8 @@ package passthroughdomain
 import (
 	"net/http"
 
+	"github.com/Oasis-Dex/oasis-sqs/sqsutil/sqshttp"
 	sqspassthroughdomain "github.com/osmosis-labs/osmosis/v28/ingest/types/passthroughdomain"
-	"github.com/osmosis-labs/sqs/sqsutil/sqshttp"
 )
 
 type TimeSeriesHTTPClient interface {

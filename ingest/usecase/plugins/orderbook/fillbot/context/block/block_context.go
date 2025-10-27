@@ -3,11 +3,11 @@ package blockctx
 import (
 	"context"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	orderbookplugindomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook/plugin"
+	txctx "github.com/Oasis-Dex/oasis-sqs/ingest/usecase/plugins/orderbook/fillbot/context/tx"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	orderbookplugindomain "github.com/osmosis-labs/sqs/domain/orderbook/plugin"
-	txctx "github.com/osmosis-labs/sqs/ingest/usecase/plugins/orderbook/fillbot/context/tx"
 	"google.golang.org/grpc"
 )
 

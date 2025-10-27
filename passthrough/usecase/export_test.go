@@ -3,9 +3,9 @@ package usecase
 import (
 	"context"
 
+	passthroughdomain "github.com/Oasis-Dex/oasis-sqs/domain/passthrough"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	passthroughdomain "github.com/osmosis-labs/sqs/domain/passthrough"
 )
 
 const (

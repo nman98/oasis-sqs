@@ -3,8 +3,8 @@ package usecase_test
 import (
 	"testing"
 
-	"github.com/osmosis-labs/sqs/domain"
-	tokensusecase "github.com/osmosis-labs/sqs/tokens/usecase"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	tokensusecase "github.com/Oasis-Dex/oasis-sqs/tokens/usecase"
 )
 
 func TestFetchAndUpdateTokens(t *testing.T) {

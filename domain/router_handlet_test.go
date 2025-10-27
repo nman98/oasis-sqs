@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/osmosis-labs/sqs/domain/number"
+	"github.com/Oasis-Dex/oasis-sqs/domain/number"
 	"github.com/stretchr/testify/require"
 )
 

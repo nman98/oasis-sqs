@@ -3,8 +3,8 @@ package middleware
 import (
 	"net/http"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
 
 	"github.com/labstack/echo/v4"
 )

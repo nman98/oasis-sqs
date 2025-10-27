@@ -3,7 +3,7 @@ package mocks
 import (
 	"context"
 
-	"github.com/osmosis-labs/sqs/domain/cosmos/auth/types"
+	"github.com/Oasis-Dex/oasis-sqs/domain/cosmos/auth/types"
 
 	authtypes "github.com/cosmos/cosmos-sdk/x/auth/types"
 )

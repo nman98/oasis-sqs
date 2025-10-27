@@ -3,10 +3,10 @@ package datafetchers
 import (
 	"strconv"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	passthroughdomain "github.com/Oasis-Dex/oasis-sqs/domain/passthrough"
+	"github.com/Oasis-Dex/oasis-sqs/log"
 	sqspassthroughdomain "github.com/osmosis-labs/osmosis/v28/ingest/types/passthroughdomain"
-	"github.com/osmosis-labs/sqs/domain"
-	passthroughdomain "github.com/osmosis-labs/sqs/domain/passthrough"
-	"github.com/osmosis-labs/sqs/log"
 	"go.uber.org/zap"
 )
 

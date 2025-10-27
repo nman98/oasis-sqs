@@ -3,11 +3,11 @@ package basefee
 import (
 	"context"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/cosmos/tx"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	routerrepo "github.com/Oasis-Dex/oasis-sqs/router/repository"
 	txfeestypes "github.com/osmosis-labs/osmosis/v28/x/txfees/types"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/cosmos/tx"
-	"github.com/osmosis-labs/sqs/log"
-	routerrepo "github.com/osmosis-labs/sqs/router/repository"
 	"go.uber.org/zap"
 )
 

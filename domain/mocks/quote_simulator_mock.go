@@ -4,7 +4,7 @@ import (
 	"context"
 
 	"cosmossdk.io/math"
-	"github.com/osmosis-labs/sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
 )
 
 type QuoteSimulatorMock struct {

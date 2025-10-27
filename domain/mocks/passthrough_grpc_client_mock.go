@@ -4,8 +4,8 @@ import (
 	"context"
 	"errors"
 
+	passthroughdomain "github.com/Oasis-Dex/oasis-sqs/domain/passthrough"
 	sdk "github.com/cosmos/cosmos-sdk/types"
-	passthroughdomain "github.com/osmosis-labs/sqs/domain/passthrough"
 	"google.golang.org/grpc"
 )
 

@@ -3,7 +3,7 @@ package mocks
 import (
 	"context"
 
-	"github.com/osmosis-labs/sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
 )
 
 // CandidateRouteSearchDataWorkerMock is a mock for CandidateRouteSearchDataWorker.

@@ -9,7 +9,7 @@ import "cosmos/msg/v1/msg.proto";
 
 import "sqs/chainregistry/v1beta1/fee_token.proto";
 
-option go_package = "github.com/osmosis-labs/sqs/pkg/api/v1beta1/chainregistry";
+option go_package = "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1/chainregistry";
 
 // GetFeeTokensRequest is the request type for the Service.Get RPC method.
 message GetFeeTokensRequest {}

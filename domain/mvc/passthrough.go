@@ -3,7 +3,7 @@ package mvc
 import (
 	"context"
 
-	passthroughdomain "github.com/osmosis-labs/sqs/domain/passthrough"
+	passthroughdomain "github.com/Oasis-Dex/oasis-sqs/domain/passthrough"
 )
 
 // PassthroughUsecase represents the passthrough module's use cases

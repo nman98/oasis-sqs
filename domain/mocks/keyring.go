@@ -3,7 +3,7 @@ package mocks
 import (
 	"encoding/hex"
 
-	"github.com/osmosis-labs/sqs/domain/keyring"
+	"github.com/Oasis-Dex/oasis-sqs/domain/keyring"
 
 	"github.com/cosmos/cosmos-sdk/crypto/keys/secp256k1"
 	cryptotypes "github.com/cosmos/cosmos-sdk/crypto/types"

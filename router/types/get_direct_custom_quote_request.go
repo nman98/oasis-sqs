@@ -5,8 +5,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/osmosis-labs/sqs/delivery/http"
-	"github.com/osmosis-labs/sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/delivery/http"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
 
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	"github.com/labstack/echo/v4"

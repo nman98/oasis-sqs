@@ -6,11 +6,11 @@ import (
 	"sync"
 	"time"
 
-	chaininfoclient "github.com/osmosis-labs/sqs/chaininfo/client"
-	chaininforepo "github.com/osmosis-labs/sqs/chaininfo/repository"
-	"github.com/osmosis-labs/sqs/domain"
+	chaininfoclient "github.com/Oasis-Dex/oasis-sqs/chaininfo/client"
+	chaininforepo "github.com/Oasis-Dex/oasis-sqs/chaininfo/repository"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
 
-	"github.com/osmosis-labs/sqs/domain/mvc"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
 )
 
 type chainInfoUseCase struct {

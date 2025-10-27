@@ -3,9 +3,9 @@ package domain
 import (
 	"context"
 
-	"github.com/osmosis-labs/sqs/domain/osmomath"
-	sqsatomic "github.com/osmosis-labs/sqs/domain/sync/atomic"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
+	"github.com/Oasis-Dex/oasis-sqs/domain/osmomath"
+	sqsatomic "github.com/Oasis-Dex/oasis-sqs/domain/sync/atomic"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
 
 	osmoingesttypes "github.com/osmosis-labs/osmosis/v28/ingest/types"
 

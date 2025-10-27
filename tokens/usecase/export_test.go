@@ -1,6 +1,6 @@
 package usecase
 
-import "github.com/osmosis-labs/sqs/domain"
+import "github.com/Oasis-Dex/oasis-sqs/domain"
 
 // PutArbitraryTypeTokenMetadata is a test helper to put arbitrary types to token metadata
 func (t *TokensUseCase) SetTokenMetadataByChainDenom(key string, value any) {

@@ -8,12 +8,12 @@ import (
 	"github.com/labstack/echo/v4"
 	"github.com/sirupsen/logrus"
 
-	deliveryhttp "github.com/osmosis-labs/sqs/delivery/http"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
-	v1beta1 "github.com/osmosis-labs/sqs/pkg/api/v1beta1"
-	api "github.com/osmosis-labs/sqs/pkg/api/v1beta1/pools"
+	deliveryhttp "github.com/Oasis-Dex/oasis-sqs/delivery/http"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
+	v1beta1 "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1"
+	api "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1/pools"
 
 	"github.com/osmosis-labs/osmosis/osmomath"
 	sqspassthroughdomain "github.com/osmosis-labs/osmosis/v28/ingest/types/passthroughdomain"

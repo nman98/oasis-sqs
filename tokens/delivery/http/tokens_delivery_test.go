@@ -8,10 +8,10 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	tokensdelivery "github.com/Oasis-Dex/oasis-sqs/tokens/delivery/http"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	tokensdelivery "github.com/osmosis-labs/sqs/tokens/delivery/http"
 
 	"github.com/labstack/echo/v4"
 	"github.com/stretchr/testify/suite"

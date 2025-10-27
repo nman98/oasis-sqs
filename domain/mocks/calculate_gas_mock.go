@@ -1,11 +1,11 @@
 package mocks
 
 import (
+	"github.com/Oasis-Dex/oasis-sqs/domain/cosmos/tx"
 	txclient "github.com/cosmos/cosmos-sdk/client/tx"
 	sdk "github.com/cosmos/cosmos-sdk/types"
 	txtypes "github.com/cosmos/cosmos-sdk/types/tx"
 	gogogrpc "github.com/cosmos/gogoproto/grpc"
-	"github.com/osmosis-labs/sqs/domain/cosmos/tx"
 )
 
 type GetCalculateGasMock func(simulateResponse *txtypes.SimulateResponse, gasUsed uint64, err error) tx.CalculateGasFn

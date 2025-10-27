@@ -4,10 +4,10 @@ import (
 	"context"
 	"sync"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	"github.com/osmosis-labs/sqs/log"
-	routerusecase "github.com/osmosis-labs/sqs/router/usecase"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	routerusecase "github.com/Oasis-Dex/oasis-sqs/router/usecase"
 
 	"go.uber.org/zap"
 )

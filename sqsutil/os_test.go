@@ -5,7 +5,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/osmosis-labs/sqs/sqsutil"
+	"github.com/Oasis-Dex/oasis-sqs/sqsutil"
 )
 
 // This test is ChatGPT generated with the following prompt:

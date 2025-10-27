@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	. "github.com/osmosis-labs/sqs/domain/workerpool"
+	. "github.com/Oasis-Dex/oasis-sqs/domain/workerpool"
 )
 
 func TestWorkerStartAndStop(t *testing.T) {

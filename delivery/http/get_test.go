@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	sqshttp "github.com/osmosis-labs/sqs/delivery/http"
+	sqshttp "github.com/Oasis-Dex/oasis-sqs/delivery/http"
 
 	"github.com/stretchr/testify/assert"
 )

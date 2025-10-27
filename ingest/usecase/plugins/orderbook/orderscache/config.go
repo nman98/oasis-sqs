@@ -1,10 +1,10 @@
 package orderbookorderscache
 
 import (
-	"github.com/osmosis-labs/sqs/domain/mvc"
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
-	passthroughdomain "github.com/osmosis-labs/sqs/domain/passthrough"
-	"github.com/osmosis-labs/sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mvc"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
+	passthroughdomain "github.com/Oasis-Dex/oasis-sqs/domain/passthrough"
+	"github.com/Oasis-Dex/oasis-sqs/log"
 )
 
 type Config struct {

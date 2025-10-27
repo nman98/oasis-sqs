@@ -3,9 +3,9 @@ package claimbot_test
 import (
 	"testing"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	"github.com/osmosis-labs/sqs/ingest/usecase/plugins/orderbook/claimbot"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	"github.com/Oasis-Dex/oasis-sqs/ingest/usecase/plugins/orderbook/claimbot"
 
 	"github.com/stretchr/testify/assert"
 )

@@ -6,15 +6,16 @@ import (
 	"os"
 	"testing"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/routertesting"
+	coingeckopricing "github.com/Oasis-Dex/oasis-sqs/tokens/usecase/pricing/coingecko"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	"github.com/osmosis-labs/sqs/router/usecase/routertesting"
-	coingeckopricing "github.com/osmosis-labs/sqs/tokens/usecase/pricing/coingecko"
 	"github.com/stretchr/testify/suite"
 )
 
 type CoingeckoPricingTestSuite struct {
+	suite.Suite
 	routertesting.RouterTestHelper
 }
 

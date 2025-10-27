@@ -5,9 +5,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/osmosis-labs/sqs/delivery/http"
-	"github.com/osmosis-labs/sqs/domain/number"
-	v1beta1 "github.com/osmosis-labs/sqs/pkg/api/v1beta1"
+	"github.com/Oasis-Dex/oasis-sqs/delivery/http"
+	"github.com/Oasis-Dex/oasis-sqs/domain/number"
+	v1beta1 "github.com/Oasis-Dex/oasis-sqs/pkg/api/v1beta1"
 
 	"github.com/labstack/echo/v4"
 )

@@ -1,7 +1,7 @@
 package mocks
 
 import (
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
 )
 
 var _ orderbookdomain.OrderBookRepository = &OrderbookRepositoryMock{}

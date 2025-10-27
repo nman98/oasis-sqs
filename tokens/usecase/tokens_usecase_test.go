@@ -9,17 +9,18 @@ import (
 
 	"github.com/stretchr/testify/suite"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/domain/cache"
-	"github.com/osmosis-labs/sqs/domain/mocks"
-	"github.com/osmosis-labs/sqs/log"
-	"github.com/osmosis-labs/sqs/router/usecase/routertesting"
-	tokensusecase "github.com/osmosis-labs/sqs/tokens/usecase"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/domain/cache"
+	"github.com/Oasis-Dex/oasis-sqs/domain/mocks"
+	"github.com/Oasis-Dex/oasis-sqs/log"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/routertesting"
+	tokensusecase "github.com/Oasis-Dex/oasis-sqs/tokens/usecase"
 
 	"github.com/osmosis-labs/osmosis/osmomath"
 )
 
 type TokensUseCaseTestSuite struct {
+	suite.Suite
 	routertesting.RouterTestHelper
 }
 

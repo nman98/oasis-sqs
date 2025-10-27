@@ -4,8 +4,8 @@ import (
 	"net/http"
 	"time"
 
+	"github.com/Oasis-Dex/oasis-sqs/validator"
 	"github.com/labstack/echo/v4"
-	"github.com/osmosis-labs/sqs/validator"
 
 	"go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp"
 )

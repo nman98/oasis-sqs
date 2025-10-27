@@ -3,13 +3,13 @@ package mvc
 import (
 	"context"
 
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	ingesttypes "github.com/Oasis-Dex/oasis-sqs/ingest/types"
 	"github.com/osmosis-labs/osmosis/osmomath"
-	"github.com/osmosis-labs/sqs/domain"
-	ingesttypes "github.com/osmosis-labs/sqs/ingest/types"
 
 	sdk "github.com/cosmos/cosmos-sdk/types"
 
-	"github.com/osmosis-labs/sqs/router/usecase/route"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/route"
 )
 
 // PoolsUsecase represent the pool's usecases

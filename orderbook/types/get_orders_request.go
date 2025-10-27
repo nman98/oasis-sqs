@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"sort"
 
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
 
 	sdk "github.com/cosmos/cosmos-sdk/types"
 

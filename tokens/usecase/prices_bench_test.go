@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/osmosis-labs/sqs/domain"
-	"github.com/osmosis-labs/sqs/router/usecase/routertesting"
+	"github.com/Oasis-Dex/oasis-sqs/domain"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/routertesting"
 )
 
 const (

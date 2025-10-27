@@ -1,6 +1,6 @@
 package mvc
 
-import chaininfoclient "github.com/osmosis-labs/sqs/chaininfo/client"
+import chaininfoclient "github.com/Oasis-Dex/oasis-sqs/chaininfo/client"
 
 // ChainInfoUsecase is the interface that defines the methods for the chain info usecase
 type ChainInfoUsecase interface {

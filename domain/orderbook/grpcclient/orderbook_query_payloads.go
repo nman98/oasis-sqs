@@ -1,7 +1,7 @@
 package orderbookgrpcclientdomain
 
 import (
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
 )
 
 // ordersByTick is a struct that represents the request payload for the orders_by_tick query.

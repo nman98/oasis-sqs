@@ -3,11 +3,11 @@ package orderbookrepository_test
 import (
 	"testing"
 
+	orderbookdomain "github.com/Oasis-Dex/oasis-sqs/domain/orderbook"
+	orderbookrepository "github.com/Oasis-Dex/oasis-sqs/orderbook/repository"
+	"github.com/Oasis-Dex/oasis-sqs/router/usecase/routertesting"
 	"github.com/osmosis-labs/osmosis/osmomath"
 	"github.com/osmosis-labs/osmosis/v28/ingest/types/cosmwasmpool"
-	orderbookdomain "github.com/osmosis-labs/sqs/domain/orderbook"
-	orderbookrepository "github.com/osmosis-labs/sqs/orderbook/repository"
-	"github.com/osmosis-labs/sqs/router/usecase/routertesting"
 	"github.com/stretchr/testify/suite"
 )
 
